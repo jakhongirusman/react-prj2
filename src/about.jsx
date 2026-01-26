@@ -1,7 +1,7 @@
 import React from "react";
 
 const AboutComponent = () => {
-  return <div>About Component</div>;
+  return <div>About page</div>;
 };
 
 export default AboutComponent;
